@@ -1,0 +1,24 @@
+# Environment variables — NEVER commit this!
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+env/
+venv/
+.venv/
+
+# Vectorstore (auto-generated, no need to commit)
+vectorstore/
+
+# Uploaded docs (user data)
+docs/*.pdf
+docs/*.txt
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
